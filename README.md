@@ -252,7 +252,4 @@ For more detailed information about the program's workflow, refer to the comment
 
 ## Contact
 
-For any questions or feedback, feel free to open an issue or contact me:
-- **Daniel Brodsky** - [Linkedin](https://www.linkedin.com/in/daniel-brod/)
-
-### Special thanks to Lior Katav for writing this software with me.
+For questions or feedback, please open an issue.
